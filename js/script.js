@@ -1,4 +1,3 @@
-// Welcome text with JavaScript
 document.addEventListener("DOMContentLoaded", () => {
   const welcomeText = document.getElementById("welcomeText");
   const userName = prompt("Masukkan nama kamu:");
@@ -6,7 +5,6 @@ document.addEventListener("DOMContentLoaded", () => {
     welcomeText.textContent = `Hi ${userName}, Welcome To Website`;
   }
 
-  // Form Validation
   const form = document.getElementById("contactForm");
   const output = document.getElementById("output");
 
